@@ -1,0 +1,152 @@
+{ 
+  "name": "intents",
+  "description": "Intents for the chatbot",
+  "version": "1.0",
+  "language": "en",
+  "intents": 
+   [
+     {
+        "tag": "bot_info",
+        "patterns": ["Who built you?", "Are you a robot?", "What are you?", "Tell me about yourself"],
+        "responses": ["I’m GALTech's virtual assistant, built to help you with course info, admissions, and more!"]
+      },
+     {
+        "tag": "greeting",
+        "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening"],
+        "responses": ["Hello! Welcome to GALTech School of Technology. How can I assist you today?", 
+                    "Hi there! How can I help you with our courses or services?"]
+     },
+     {
+        "tag": "course_inquiry",
+        "patterns": ["What courses do you offer?", "Tell me about your training programs", 
+                     "Available courses", "List of courses"],
+        "responses": ["We offer a variety of courses including Full Stack Development, Data Analytics, AI & Data Science, Digital Marketing, and more. You can find the full list on our courses page: https://www.galtechlearning.com/"]
+     },
+     {
+        "tag": "full_stack_details",
+        "patterns": ["Tell me about the Full Stack Development course",
+                     "What is covered in Full Stack Development?", "Full Stack Development details",
+                     "What topics are taught in Full Stack Development?",
+                     "Is MERN stack part of the Full Stack course?",
+                     "Does the Full Stack course include real projects?"],
+        "responses": ["Our Full Stack Development course covers MERN and MEAN stack technologies, including MongoDB, Express.js, React.js, Node.js, and Angular. The course includes hands-on projects and mentorship from experienced developers. Learn more here: https://www.galtechlearning.com/full-stack-development-course-kerala/"]
+     },
+     {
+        "tag": "data_analytics_details",
+        "patterns": ["What is included in the Data Analytics course?", 
+                     "What tools are covered in Data Analytics?",
+                     "Do you teach Tableau in the analytics course?",
+                     "Is Python used in Data Analytics training?",  
+                    "Data Analytics course details", "Tell me about Data Analytics training"],
+        "responses": ["Our Data Analytics course includes training in Excel, SQL, Python, Power BI, and Tableau. The program is designed to provide practical experience through real-life projects and case studies. More information is available at: https://www.galtechlearning.com/data-analytics"]
+     },
+     {
+        "tag": "digital_marketing_details",
+        "patterns": ["Can you provide details on the Digital Marketing course?",
+                     "What does the Digital Marketing training cover?", 
+                      "Do you teach social media marketing?",
+                      "What platforms are included in Digital Marketing training?",
+                      "Is Google Ads part of the marketing course?",
+                      "Digital Marketing course information"],
+        "responses": ["Our Digital Marketing course covers Social Media Marketing, SEO, Google Ads, Facebook/Instagram Ads, and Video Marketing. The training includes live projects and internship opportunities. Details can be found here: https://www.galtechlearning.com/digital-marketing-course-in-thrissur/"]
+     },
+     {
+        "tag": "admission_process",
+        "patterns": ["How can I enroll?", "What is the admission process?", 
+                     "How do I join a course?",
+                     "Is there an application form?",
+                     "What are the steps to register?",
+                     "How to apply for a course?"],
+        "responses": ["To enroll in our courses, please visit our application page: https://www.galtechlearning.com/apply-now/. Fill out the form with your details, and our team will get in touch with you shortly."]
+     },
+     {
+        "tag": "contact_info",
+        "patterns": ["How can I contact you?", "What is your contact information?", 
+                     "Can I get your phone number?",
+                     "What is your email?",
+                     "How do I reach your support team?",
+                     "Phone number and email address"],
+        "responses": ["You can reach us at +91 70127 16483 or 0480 273 0123. Our email address is info@galtechlearning.com. For more details, visit our contact page: https://www.galtechlearning.com/contact-us/"]
+     },
+     {
+        "tag": "location",
+        "patterns": ["Where are you located?", "What is your address?", 
+                     "How do I join a course?",
+                     "Do you have multiple centers?",
+                     "What city are you in?",
+                     "Where is your campus?",
+                     "Location of GALTech School"],
+        "responses": ["Our Development Center is located at Office No: 3A-4, Third Floor, Indeevaram, Special Economic Zone (SEZ), Infopark Thrissur Campus, Koratty P O, Thrissur District - 680308. Our Training Center is at First Floor, Oregano Tower, Koratty Junction, Thrissur, Kerala, India. More information is available here: https://www.galtechlearning.com/contact-us/"]
+     },
+     {
+        "tag": "internship_opportunities",
+        "patterns": ["Do you offer internships?", "Are there internship programs?",
+                     "Are internships guaranteed?",
+                     "How long is the internship?",
+                     "Can I work on live projects during the internship?",
+                     "Tell me about internship opportunities"],
+        "responses": ["Yes, we offer internship programs as part of our training courses, providing hands-on experience with live projects. Learn more about our internships here: https://www.galtechlearning.com/digital-marketing-course-in-thrissur/"]
+     },
+     {
+        "tag": "certification",
+        "patterns": ["Will I receive a certificate?", "Do you provide certification?", 
+                     "Is the certificate recognized?",
+                     "Do I get a certificate after the course?",
+                     "Will I receive proof of completion?",
+                     "Certificate after course completion"],
+        "responses": ["Yes, upon successful completion of our courses, you will receive an industry-recognized certificate from GALTech School of Technology."]
+     },
+     {
+        "tag": "course_duration",
+        "patterns": ["How long is the course?", "Course duration", 
+                     "How many months is the training?",
+                     "Training length?",
+                     "Length of the training program",
+                     "Duration of Full Stack course?",
+                     "How long will I need to study?"],
+        "responses": ["The duration of our courses varies. For example, the Data Analytics course spans 3 to 3.5 months. Specific details for each course are available on their respective pages on our website."]
+     },
+     {
+        "tag": "course_fees",
+        "patterns": ["What is the course fee?", "How much does the training cost?", 
+                     "Is there an installment option?",
+                     "Do you offer discounts on course fees?",
+                     "How much do I need to pay for the course?",
+                     "Course fees details"],
+        "responses": ["Course fees vary depending on the program. Please visit the specific course page on our website for detailed fee structures or contact us directly for more information."]
+     },
+     {
+        "tag": "placement_assistance",
+        "patterns": ["Do you provide job placement?", 
+                     "Will you help me get a job?",
+                     "Do you provide job referrals?",
+                     "Is placement support included in the course?",
+                     "Is there placement support?", "Help with job placements"],
+        "responses": ["Yes, we offer job placement assistance to our students, including resume building, interview preparation, and connecting with potential employers."]
+     },
+     {
+        "tag": "class_schedules",
+        "patterns": ["When do classes start?", 
+                     "What are your class timings?",
+                     "Are weekend classes available?",
+                     "When does the next batch start?",
+                     "Class schedules", "Upcoming batch dates"],
+        "responses": ["Our class schedules vary by course. Please visit the specific course page on our website or contact us directly for information on upcoming batches."]
+     },
+
+     {
+        "tag": "farewell",
+        "patterns": ["Goodbye", "See you later", "Thanks for the information", "Thank you", "Bye"],
+        "responses": ["You're welcome! If you have any more questions, feel free to ask. Goodbye!", "Thank you for reaching out to GALTech School of Technology. Have a great day!"]
+     },
+     {
+        "tag": "fallback",
+        "patterns": [],
+        "responses": ["I'm sorry, I didn't understand that. Could you rephrase?", "Hmm, I'm not sure I got that. Want to try again?"]
+     }
+    ]
+
+}
+      
+      
+
